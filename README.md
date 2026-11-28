@@ -68,8 +68,8 @@ ai-image-detector/
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/yourusername/ai-image-detector.git
-cd ai-image-detector
+git clone https://github.com/Demonrux/AI-Detector.git
+cd AI-Detector
 ```
 ### 2. Создание виртуального окружения
 ```bash
