@@ -17,10 +17,6 @@
 ## Диаграмма проекта
 <img width="2160" height="2320" alt="ai-detector-architecture" src="https://github.com/user-attachments/assets/dad65e99-95aa-41ca-90c7-ccbb2369c509" />
 
-<div style="width: 100%; height: 600px; overflow: hidden;">
-  <img width="2160" alt="ai-detector-architecture" src="https://github.com/user-attachments/assets/dad65e99-95aa-41ca-90c7-ccbb2369c509" />
-</div>
-
 ## Структура проекта
 ```text
 ai-image-detector/
